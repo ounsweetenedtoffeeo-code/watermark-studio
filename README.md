@@ -2,6 +2,12 @@
 
 Windows 桌面水印工具，当前源码版本 **v2.4.4**。采用 PySide6 玻璃风格界面，文件均在本机处理。
 
+## 下载安装
+
+**[下载 Windows 安装包 v2.4.4](https://github.com/ounsweetenedtoffeeo-code/watermark-studio/releases/download/v2.4.4/WatermarkStudio-v2.4.4-Setup.exe)** · [查看所有版本](https://github.com/ounsweetenedtoffeeo-code/watermark-studio/releases)
+
+下载后双击 EXE，按提示安装；无需另装 Python。也可从右侧 **Releases** 进入，在 **Assets** 中选择 `WatermarkStudio-v2.4.4-Setup.exe`。`Source code` 压缩包是源码，不是安装程序。仓库为私有，下载时需要登录有访问权限的 GitHub 账号。
+
 ## 功能
 
 - 拖入 PPT / PPTX、PDF 和常见图片；演示文稿自动转为 PDF。
