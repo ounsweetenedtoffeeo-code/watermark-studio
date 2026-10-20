@@ -1,0 +1,54 @@
+PPT / PDF / Image Watermark Tool - third-party components
+
+Application source: GNU Affero General Public License version 3.
+Complete application source is included as watermark_gui.py, watermark_engine.py,
+watermark_canvas.py, paged_preview.py, style_store.py, number_controls.py and glass_theme.py.
+Original vector artwork and its PNG/ICO renders are included in assets/.
+The supplied build.cmd and requirements.txt rebuild the optional PyInstaller executable.
+package_runtime.py assembles the application-local official CPython runtime,
+the collected dependencies and the complete source. The installer launches
+the signed pythonw.exe with watermark_gui.py as its script argument.
+GNU AGPL v3 text: LICENSE.txt.
+
+PyMuPDF / MuPDF 1.28.2: GNU AGPL v3 (open-source option).
+Sources: https://github.com/pymupdf/PyMuPDF/tree/1.28.2
+MuPDF sources: https://mupdf.com/releases/
+License information: https://pymupdf.readthedocs.io/en/latest/about.html
+
+PySide6 / shiboken6 / Qt 6.11.2: LGPL v3 (open-source option).
+Sources: https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.2-src/
+Qt sources: https://download.qt.io/official_releases/qt/6.11/6.11.2/
+LGPL v3 and GPL v3 text: licenses/LGPL-3.0.txt and licenses/GPL-3.0.txt.
+Qt/PySide libraries are unmodified. Use the supplied Python source with your own
+installed compatible PySide6/Qt libraries to replace or debug those components.
+
+Pillow 12.3.0: MIT-CMU and bundled image-library licenses.
+Sources: https://github.com/python-pillow/Pillow/tree/12.3.0
+Full notices: licenses/Pillow_LICENSE.txt.
+
+pywin32 312: PSF-style license and its component notices.
+Sources: https://github.com/mhammond/pywin32/tree/b312
+Notices: licenses/pywin32/.
+
+Python 3.12.10: Python Software Foundation License and included third-party notices.
+Sources: https://www.python.org/downloads/release/python-31210/
+Full license: licenses/Python_LICENSE.txt.
+
+PyInstaller 6.22.3: GPL v2 or later with its bootloader exception.
+Sources: https://github.com/pyinstaller/pyinstaller/tree/v6.22.3
+Full notices: licenses/PyInstaller_COPYING.txt.
+
+Microsoft PowerPoint and LibreOffice are not bundled. The application invokes
+an existing installation on the user's machine to convert presentations.
+
+Additional model-free components:
+NumPy 2.5.3: BSD-3-Clause and component licenses; licenses/numpy/.
+Sources: https://github.com/numpy/numpy
+pillow-heif 1.8.1: BSD-3-Clause and bundled codec licenses; licenses/pillow-heif/.
+Sources: https://github.com/bigcat88/pillow_heif
+Mutagen 1.48.1: GPL v2 or later; licenses/mutagen/.
+Sources: https://github.com/quodlibet/mutagen
+watermarks-remover: MIT; vendor/wr/LICENSE.txt and vendor/wr/UPSTREAM.txt.
+Sources: https://github.com/guillaumemeyer/watermarks-remover
+Only format and Unicode modules are included. Model backends are not included.
+Installer Chinese strings adapted from Inno Setup Default.isl.

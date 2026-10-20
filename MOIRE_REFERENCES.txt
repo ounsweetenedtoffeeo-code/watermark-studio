@@ -1,0 +1,15 @@
+摩尔纹绘制参考
+
+按 GitHub 星标排序检索相关项目，筛选出生成摩尔纹和可见水印的实现。
+检索日期：2026-10-14。星标会随时间变化。
+
+1. Vitruves/firemark，检索时 102 星。
+   https://github.com/Vitruves/firemark
+   同心圆/轻微椭圆变形的安全纹理：src/watermark/filigrane.rs 的 draw_moire。
+
+2. TAdeJong/moire-lattice-generator，检索时 79 星。
+   https://github.com/TAdeJong/moire-lattice-generator
+   多方向晶格与旋转晶格的干涉，参见 latticegen/latticegeneration.py。
+
+本工具参考上述视觉方案，以独立实现绘制确定性的水印；同一组参数在预览、
+导出和下次启动时保持一致。未包含上述项目的程序、模型或依赖。

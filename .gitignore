@@ -1,0 +1,46 @@
+# Local environments and Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build outputs, bundled runtime and installers
+build/
+dist/
+runtime/
+_internal/
+*.exe
+*.msi
+*.dll
+*.pyd
+*.zip
+*.7z
+
+# Credentials, user preferences and generated files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+styles.json
+styles/
+exports/
+outputs/
+work/
+*.log
+*.tmp
+*.bak
+*.pdf
+*.ppt
+*.pptx
+*.pptm
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini

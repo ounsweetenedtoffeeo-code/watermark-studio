@@ -1,0 +1,3 @@
+https://github.com/guillaumemeyer/watermarks-remover
+Commit: Archive SHA256: d4bb77c92c24ae155d6ea9b0d05d5c6f3ddd77e9d2e1fb8e616fb7850cd7ae64
+Adaptation: namespace imports only. No model backends or HTTP service included.
